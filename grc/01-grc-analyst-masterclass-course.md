@@ -8,8 +8,8 @@
 - [ ] SOC2 Framework
 - [ ] NIST Risk Management Framework (RMF)
 - [ ] NIST Cybersecurity Framework (CSF) 2.0
-- [ ] **Practical Lab:** Practical auditing
-- [ ] **Practical Lab:** Practical auditing (part 2)
+- [ ] **Practical Lab:** Practical Auditing
+- [ ] **Practical Lab:** Practical Auditing (*part 2*)
 - [ ] **Quiz:** Compliance and Audit
 - [ ] Conclusion and Touchpoints
 
@@ -18,7 +18,7 @@
 - [ ] Security Awareness Baseline Assessment
 - [ ] Know Your Audience
 - [ ] Tools of the Trade
-- [ ] "Tabletop Exercises Are Your Friend"
+- [ ] *"Tabletop Exercises Are Your Friend"*
 - [ ] **Practical Lab:** Raising Awareness
 - [ ] **Quiz:** Security Awareness
 - [ ] Conclusion and Touchpoints
@@ -31,8 +31,8 @@
 - [ ] What is Cybersecurity Risk? (3 of 4)
 - [ ] What is Cybersecurity Risk? (4 of 4)
 - [ ] What is Threat Modeling?
-- [ ] **Practical Lab:** Risk assessment
-- [ ] **Practical Lab:** Risk assessment (part 2)
+- [ ] **Practical Lab:** Risk Assessment
+- [ ] **Practical Lab:** Risk Assessment (*part 2*)
 - [ ] **Quiz**: Cybersecurity Risk
 - [ ] Conclusion and Touchpoints 
 
@@ -42,7 +42,7 @@
 - [ ] Policies
 - [ ] Standards
 - [ ] Procedures
-- [ ] **Practical Lab:** Researching and writing an effective policy
+- [ ] **Practical Lab:** Researching and Writing an Effective Policy
 - [ ] **Quiz**: Governance
 - [ ] Conclusion and Touchpoints
 
